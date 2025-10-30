@@ -1,0 +1,177 @@
+:root {
+  --bg:#0f1724; 
+  --card:#0b1220; 
+  --accent:#7c3aed; 
+  --muted:#9aa4b2; 
+  --glass: rgba(255,255,255,0.03);
+  --radius:14px; 
+  --glass2: rgba(255,255,255,0.02);
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto;
+  background: linear-gradient(180deg, #071025 0%, #071932 100%);
+  color: #e6eef7;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 32px;
+}
+
+.wrap {
+  width: 960px;
+  max-width: 96%;
+  display: grid;
+  grid-template-columns: 1fr 380px;
+  gap: 28px;
+  align-items: start;
+}
+
+.card {
+  background: linear-gradient(180deg, var(--glass), var(--glass2));
+  border-radius: var(--radius);
+  padding: 22px;
+  box-shadow: 0 6px 30px rgba(2,6,23,0.6);
+}
+
+header {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.logo {
+  width: 56px;
+  height: 56px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, var(--accent), #4f46e5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+}
+
+h1 {
+  font-size: 18px;
+  margin: 0;
+}
+
+p.lead {
+  margin: 6px 0 0;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+/* timer area */
+.timer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  padding: 18px;
+  border-radius: 12px;
+}
+
+.time {
+  font-size: 64px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.controls {
+  display: flex;
+  gap: 10px;
+}
+
+button {
+  border: 0;
+  padding: 10px 14px;
+  border-radius: 10px;
+  cursor: pointer;
+  background: #0f1724;
+  color: inherit;
+  font-weight: 600;
+}
+
+button.primary {
+  background: linear-gradient(90deg, var(--accent), #4f46e5);
+  box-shadow: 0 6px 18px rgba(124,58,237,0.18);
+}
+
+button.ghost {
+  background: transparent;
+  border: 1px solid rgba(255,255,255,0.06);
+}
+
+/* presets */
+.presets {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.preset {
+  padding: 8px 12px;
+  border-radius: 12px;
+  background: rgba(255,255,255,0.02);
+  cursor: pointer;
+}
+
+/* tasks */
+.tasks {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.task-input {
+  display: flex;
+  gap: 8px;
+}
+
+input[type=text] {
+  flex: 1;
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid rgba(255,255,255,0.04);
+  background: transparent;
+  color: inherit;
+}
+
+ul.task-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+li.task {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  padding: 10px;
+  border-radius: 10px;
+  background: rgba(255,255,255,0.02);
+}
+
+.small {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+footer.small {
+  font-size: 12px;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 14px;
+}
+
+@media(max-width:820px) {
+  .wrap { grid-template-columns: 1fr; }
+}
